@@ -1,5 +1,7 @@
 # Fritz.Wulf Repository
 
+[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Fritz.Wulf is a device-aware Freetz-NG extension and package platform. This repository is the public package source and GitHub Pages feed for supported FRITZ!Box profiles.
 
 ## Status
